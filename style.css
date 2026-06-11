@@ -1,0 +1,319 @@
+/* --- Configurações Gerais e Reset --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    overflow-x: hidden;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background-color: #f4f7f6; 
+    color: #4a5568;
+    line-height: 1.6;
+}
+
+h1 {
+    font-size: 32px;
+    color: #2c3e50;
+    text-align: center;
+}
+strong{
+ font-size: 24px;
+}
+li{
+    font-size: 16px;
+}
+
+p {
+    font-size: 16px;
+    text-align: justify;
+    color: #4a5568;
+}
+
+.pfooter {
+    font-size: 14px;
+}
+
+
+.ex5 video {
+   position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;   
+    height: 100vh;  
+    object-fit: cover; 
+    z-index: -1;    
+    opacity: 0.85;
+}
+
+
+a {
+    color: inherit;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 4%;
+    background: rgba(255, 255, 255, 0.95); 
+    backdrop-filter: blur(10px); 
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08); 
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    z-index: 1000;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    height: 60px; 
+    width: auto;
+    object-fit: contain;
+}
+
+.logonome {
+    font-size: 18px;
+    font-weight: 700;
+    color: #2c3e50; 
+    letter-spacing: 1px;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-list li a {
+    font-weight: 600;
+    font-size: 15px;
+    color: #4a5568;
+    padding: 8px 12px;
+    border-radius: 4px;
+}
+
+.nav-list li a:hover, 
+.nav-list li a.active {
+    color: #b22485; 
+    background: rgba(178, 36, 133, 0.08); 
+}
+
+
+main {
+    width: 90%;
+    max-width: 900px;
+    margin: 120px auto 40px auto; 
+    padding: 40px;
+    border-radius: 16px;
+    background-color: rgba(255, 255, 255, 0.98); 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.main-title {
+    font-size: 2rem;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    font-weight: 800;
+    text-align: justify;
+}
+
+.main-title1 {
+    font-size: 2rem;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    font-weight: 800;
+    text-align: center;
+}
+
+
+
+.card-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card-item {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    border: 1px solid #e2e8f0;
+    text-align: justify;
+}
+
+.card-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(178, 36, 133, 0.15); /* Sombra sutil na cor roxa no hover */
+    border-color: #b22485;
+}
+
+.card-item img {
+    width: 100%;
+    aspect-ratio: 16/9;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+
+.tag {
+    display: inline-block;
+    padding: 4px 12px;
+    font-size: 0.75rem;
+    border-radius: 50px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.campanhas { background-color: #fce7f3; color: #b22485; }
+.instituidores { background-color: #e0f2fe; color: #0369a1; }
+.objetivos { background-color: #dcfce7; color: #15803d; }
+
+.card-item h3 {
+    color: #2c3e50; 
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-align: left;
+    flex-grow: 1;
+}
+
+.card-item .arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 35px;
+    width: 35px;
+    color: #b22485;
+    border: 1px solid #b22485;
+    border-radius: 50%;
+    margin-top: 20px;
+    align-self: flex-end;
+    transition: all 0.3s ease;
+}
+
+.card-item:hover .arrow {
+    background: #b22485;
+    color: #fff;
+}
+
+
+.content-page {
+    text-align: left;
+}
+
+.content-page h1 {
+    font-size: 2.2rem;
+    color: #2c3e50;
+    margin-bottom: 25px;
+    line-height: 1.2;
+}
+
+.content-page h2 {
+    font-size: 1.6rem;
+    color: #2c3e50;
+    margin: 35px 0 20px 0;
+}
+
+.content-page p {
+    font-size: 1.1rem;
+    color: #4a5568;
+    margin-bottom: 20px;
+}
+
+
+.types-list {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.types-list li {
+    font-size: 1.05rem;
+    margin-bottom: 15px;
+    padding-left: 15px;
+    border-left: 3px solid #b22485; 
+    color: #4a5568;
+}
+
+.types-list li strong {
+    color: #2c3e50;
+}
+
+
+.quote-container {
+    margin: 30px 0;
+    padding: 20px;
+    background: rgba(178, 36, 133, 0.03); 
+    border-left: 4px solid #b22485;
+    border-radius: 0 8px 8px 0;
+    font-style: italic;
+}
+
+.quote-container blockquote {
+    font-size: 1.15rem;
+    color: #4a5568;
+    font-weight: 500;
+}
+
+.imgpag2 {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    margin-top: 20px;
+}
+
+
+footer {
+    background: #ffffff;
+    padding: 20px;
+    text-align: center;
+    width: 100%;
+    box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.02);
+    font-size: 0.9rem;
+    color: #718096;
+}
+
+
+@media (max-width: 768px) {
+    main {
+        padding: 20px;
+        margin-top: 140px; 
+    }
+    
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 15px;
+        gap: 15px;
+    }
+    
+    .nav-list {
+        gap: 10px;
+    }
+    
+    .content-page h1 { font-size: 1.7rem; }
+    .content-page h2 { font-size: 1.4rem; }
+}
+@media (min-width: 769px) {
+    .card-list .card-item:first-child {
+        grid-column: span 2;
+    }
+}
